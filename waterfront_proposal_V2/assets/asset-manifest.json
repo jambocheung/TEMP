@@ -1,0 +1,569 @@
+[
+  {
+    "file": "assets/images/hero/hero-night.webp",
+    "source": "PDF p34",
+    "caption": "结尾夜景主视觉",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/hero/hero-day.webp",
+    "source": "PDF p22",
+    "caption": "入口与白天河岸氛围",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/site/site-location-map.webp",
+    "source": "PDF p3",
+    "caption": "项目区位图",
+    "size": [
+      1294,
+      836
+    ]
+  },
+  {
+    "file": "assets/images/site/site-aerial.webp",
+    "source": "PDF p3",
+    "caption": "场地航拍/卫星图",
+    "size": [
+      1635,
+      1025
+    ]
+  },
+  {
+    "file": "assets/images/site/waterfront-resource-01.webp",
+    "source": "PDF p4",
+    "caption": "滨水岸线资源",
+    "size": [
+      473,
+      266
+    ]
+  },
+  {
+    "file": "assets/images/site/harbor-resource-01.webp",
+    "source": "PDF p4",
+    "caption": "港口文化资源",
+    "size": [
+      782,
+      453
+    ]
+  },
+  {
+    "file": "assets/images/site/yacht-resource-01.webp",
+    "source": "PDF p4",
+    "caption": "游艇特色资源",
+    "size": [
+      416,
+      234
+    ]
+  },
+  {
+    "file": "assets/images/site/site-condition-01.webp",
+    "source": "PDF p4",
+    "caption": "现场条件资源",
+    "size": [
+      664,
+      443
+    ]
+  },
+  {
+    "file": "assets/images/judgment/ordinary-commercial-street.webp",
+    "source": "PDF p5",
+    "caption": "普通滨水商业街风险对比",
+    "size": [
+      596,
+      676
+    ]
+  },
+  {
+    "file": "assets/images/judgment/quality-waterfront.webp",
+    "source": "PDF p5",
+    "caption": "有秩序的滨水生活场景",
+    "size": [
+      1202,
+      676
+    ]
+  },
+  {
+    "file": "assets/images/judgment/yacht-value.webp",
+    "source": "PDF p6",
+    "caption": "游艇元素价值示意",
+    "size": [
+      1672,
+      870
+    ]
+  },
+  {
+    "file": "assets/images/strategy/space-segment-map.webp",
+    "source": "PDF p9",
+    "caption": "空间分段总图",
+    "size": [
+      1294,
+      836
+    ]
+  },
+  {
+    "file": "assets/images/strategy/consumption-chain-waterfront.webp",
+    "source": "PDF p11",
+    "caption": "船景与夜间消费氛围",
+    "size": [
+      1672,
+      386
+    ]
+  },
+  {
+    "file": "assets/images/strategy/winter-operation.webp",
+    "source": "PDF p12",
+    "caption": "冬季经营意向",
+    "size": [
+      375,
+      562
+    ]
+  },
+  {
+    "file": "assets/images/cases/wharf-dc-01.webp",
+    "source": "PDF p13",
+    "caption": "The Wharf DC 案例图一",
+    "size": [
+      750,
+      500
+    ]
+  },
+  {
+    "file": "assets/images/cases/wharf-dc-02.webp",
+    "source": "PDF p13",
+    "caption": "The Wharf DC 案例图二",
+    "size": [
+      656,
+      501
+    ]
+  },
+  {
+    "file": "assets/images/cases/wharf-dc-03.webp",
+    "source": "PDF p13",
+    "caption": "The Wharf DC 案例图三",
+    "size": [
+      500,
+      500
+    ]
+  },
+  {
+    "file": "assets/images/cases/wynyard-01.webp",
+    "source": "PDF p14",
+    "caption": "Wynyard Quarter 案例图一",
+    "size": [
+      828,
+      502
+    ]
+  },
+  {
+    "file": "assets/images/cases/wynyard-02.webp",
+    "source": "PDF p14",
+    "caption": "Viaduct Harbour 案例图二",
+    "size": [
+      615,
+      501
+    ]
+  },
+  {
+    "file": "assets/images/cases/wynyard-03.webp",
+    "source": "PDF p14",
+    "caption": "奥克兰滨水案例图三",
+    "size": [
+      469,
+      502
+    ]
+  },
+  {
+    "file": "assets/images/cases/allas-loyly-01.webp",
+    "source": "PDF p15",
+    "caption": "Allas Sea Pool / Loyly 案例图一",
+    "size": [
+      339,
+      502
+    ]
+  },
+  {
+    "file": "assets/images/cases/allas-loyly-02.webp",
+    "source": "PDF p15",
+    "caption": "Allas Sea Pool / Loyly 案例图二",
+    "size": [
+      652,
+      501
+    ]
+  },
+  {
+    "file": "assets/images/cases/allas-loyly-03.webp",
+    "source": "PDF p15",
+    "caption": "Allas Sea Pool / Loyly 案例图三",
+    "size": [
+      775,
+      424
+    ]
+  },
+  {
+    "file": "assets/images/cases/reffen-01.webp",
+    "source": "PDF p16",
+    "caption": "Reffen 案例图一",
+    "size": [
+      400,
+      500
+    ]
+  },
+  {
+    "file": "assets/images/cases/reffen-02.webp",
+    "source": "PDF p16",
+    "caption": "Reffen 案例图二",
+    "size": [
+      502,
+      502
+    ]
+  },
+  {
+    "file": "assets/images/cases/reffen-03.webp",
+    "source": "PDF p16",
+    "caption": "Reffen 案例图三",
+    "size": [
+      928,
+      522
+    ]
+  },
+  {
+    "file": "assets/images/cases/reffen-04.webp",
+    "source": "PDF p16",
+    "caption": "Reffen 案例图四",
+    "size": [
+      576,
+      501
+    ]
+  },
+  {
+    "file": "assets/images/structures/material-metal-01.webp",
+    "source": "PDF p17",
+    "caption": "轻量化构筑物材料参考",
+    "size": [
+      429,
+      572
+    ]
+  },
+  {
+    "file": "assets/images/structures/material-wood-01.webp",
+    "source": "PDF p17",
+    "caption": "木质构筑物参考",
+    "size": [
+      429,
+      572
+    ]
+  },
+  {
+    "file": "assets/images/structures/material-transparent-01.webp",
+    "source": "PDF p17",
+    "caption": "透明或膜材构筑物参考",
+    "size": [
+      431,
+      572
+    ]
+  },
+  {
+    "file": "assets/images/structures/material-pavilion-01.webp",
+    "source": "PDF p17",
+    "caption": "轻量亭廊参考",
+    "size": [
+      431,
+      572
+    ]
+  },
+  {
+    "file": "assets/images/structures/form-box-01.webp",
+    "source": "PDF p18",
+    "caption": "盒子型构筑物参考",
+    "size": [
+      450,
+      600
+    ]
+  },
+  {
+    "file": "assets/images/structures/form-pitched-01.webp",
+    "source": "PDF p18",
+    "caption": "坡顶构筑物参考",
+    "size": [
+      450,
+      600
+    ]
+  },
+  {
+    "file": "assets/images/structures/form-open-01.webp",
+    "source": "PDF p18",
+    "caption": "开放亭廊参考",
+    "size": [
+      400,
+      600
+    ]
+  },
+  {
+    "file": "assets/images/structures/form-market-01.webp",
+    "source": "PDF p18",
+    "caption": "市集构筑物参考",
+    "size": [
+      432,
+      602
+    ]
+  },
+  {
+    "file": "assets/images/structures/construction-frame-01.webp",
+    "source": "PDF p19",
+    "caption": "轻钢框架参考",
+    "size": [
+      372,
+      517
+    ]
+  },
+  {
+    "file": "assets/images/structures/construction-modular-01.webp",
+    "source": "PDF p19",
+    "caption": "模块化构筑物参考",
+    "size": [
+      633,
+      484
+    ]
+  },
+  {
+    "file": "assets/images/structures/construction-dry-assembly-01.webp",
+    "source": "PDF p19",
+    "caption": "干式拼装参考",
+    "size": [
+      690,
+      516
+    ]
+  },
+  {
+    "file": "assets/images/structures/lightweight-system-overview.webp",
+    "source": "PDF p20",
+    "caption": "轻量化构筑物系统图",
+    "size": [
+      1672,
+      889
+    ]
+  },
+  {
+    "file": "assets/images/site/site-photo-current.webp",
+    "source": "PDF p21",
+    "caption": "现场照片",
+    "size": [
+      1753,
+      822
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/waterfront-day-01.webp",
+    "source": "PDF p22",
+    "caption": "白天入口与滨水场景",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/waterfront-dusk-01.webp",
+    "source": "PDF p23",
+    "caption": "傍晚河岸场景",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/waterfront-night-01.webp",
+    "source": "PDF p24",
+    "caption": "夜间水岸场景",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/waterfront-night-02.webp",
+    "source": "PDF p25",
+    "caption": "夜间餐饮与水岸场景",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/waterfront-day-02.webp",
+    "source": "PDF p26",
+    "caption": "日间慢行与外摆场景",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/winter-warm-01.webp",
+    "source": "PDF p27",
+    "caption": "冬季航海意向",
+    "size": [
+      412,
+      602
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/winter-warm-02.webp",
+    "source": "PDF p27",
+    "caption": "冬季暖饮意向",
+    "size": [
+      522,
+      602
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/winter-warm-03.webp",
+    "source": "PDF p27",
+    "caption": "冬季雪景暖棚意向",
+    "size": [
+      336,
+      602
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/winter-warm-04.webp",
+    "source": "PDF p27",
+    "caption": "冬季火炉社交意向",
+    "size": [
+      452,
+      603
+    ]
+  },
+  {
+    "file": "assets/images/atmosphere/harbor-architecture-01.webp",
+    "source": "PDF p28",
+    "caption": "水岸建筑与灯塔意向",
+    "size": [
+      1626,
+      546
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-overview.webp",
+    "source": "PDF p29",
+    "caption": "多点打卡传播触点总览",
+    "size": [
+      1570,
+      900
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-entry.webp",
+    "source": "PDF p29",
+    "caption": "入口标志性构筑物",
+    "size": [
+      532,
+      563
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-yacht.webp",
+    "source": "PDF p29",
+    "caption": "游艇泊位传播触点",
+    "size": [
+      839,
+      362
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-night.webp",
+    "source": "PDF p29",
+    "caption": "水面夜景传播触点",
+    "size": [
+      876,
+      318
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-dining.webp",
+    "source": "PDF p29",
+    "caption": "船景餐位传播触点",
+    "size": [
+      517,
+      621
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-fish.webp",
+    "source": "PDF p29",
+    "caption": "鱼获展示传播触点",
+    "size": [
+      426,
+      475
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-market.webp",
+    "source": "PDF p29",
+    "caption": "季节市集传播触点",
+    "size": [
+      599,
+      448
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-winter.webp",
+    "source": "PDF p29",
+    "caption": "冬季暖棚传播触点",
+    "size": [
+      646,
+      344
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-harbor.webp",
+    "source": "PDF p29",
+    "caption": "港口元素装置传播触点",
+    "size": [
+      501,
+      475
+    ]
+  },
+  {
+    "file": "assets/images/branding/checkpoint-family-pet.webp",
+    "source": "PDF p29",
+    "caption": "亲子与宠物传播触点",
+    "size": [
+      675,
+      380
+    ]
+  },
+  {
+    "file": "assets/images/branding/wayfinding-structure.webp",
+    "source": "PDF p30",
+    "caption": "构筑物导视参考",
+    "size": [
+      400,
+      600
+    ]
+  },
+  {
+    "file": "assets/images/branding/wayfinding-signage.webp",
+    "source": "PDF p30",
+    "caption": "视觉导视参考",
+    "size": [
+      373,
+      601
+    ]
+  },
+  {
+    "file": "assets/images/branding/material-color-board.webp",
+    "source": "PDF p31",
+    "caption": "材料与色彩基调",
+    "size": [
+      1612,
+      696
+    ]
+  }
+]
